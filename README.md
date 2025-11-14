@@ -32,7 +32,7 @@ The [Fashion MNIST dataset](https://github.com/zalandoresearch/fashion-mnist) is
 
 Both models achieve excellent performance with a simple architecture and a small number of training epochs:
 
-*   **Keras Model Accuracy:** ~90.87%
-*   **PyTorch Model Accuracy:** ~90.01%
+*   **Keras Model Accuracy:** ~91.21%
+*   **PyTorch Model Accuracy:** ~91.67 %
 
 The training history plots also provide a good illustration of the learning process and the onset of overfitting, making it a great educational example.
